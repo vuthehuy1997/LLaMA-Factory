@@ -1,0 +1,160 @@
+[
+  {
+    "bbox": [
+      117.993,
+      110.376,
+      402.423,
+      130.532
+    ],
+    "category": "Text",
+    "text": "# Những cản trở lớn nhất cần được cải thiện"
+  },
+  {
+    "bbox": [
+      63.793,
+      189.559,
+      269.561,
+      202.036
+    ],
+    "category": "Section-header",
+    "text": "## TÍNH MINH BẠCH CỦA MÔI TRƯỜNG KINH DOANH"
+  },
+  {
+    "bbox": [
+      63.793,
+      209.715,
+      197.135,
+      222.672
+    ],
+    "category": "Text",
+    "text": "PCI đánh giá các nội dung chính:"
+  },
+  {
+    "bbox": [
+      63.793,
+      229.87,
+      472.931,
+      255.305
+    ],
+    "category": "List-item",
+    "text": "* Khả năng tiếp cận²³ của doanh nghiệp tới các tài liệu của cơ quan nhà nước trong tỉnh (tài liệu pháp lý, tài liệu về quy hoạch);"
+  },
+  {
+    "bbox": [
+      63.793,
+      262.983,
+      420.17,
+      275.94
+    ],
+    "category": "List-item",
+    "text": "* Việc cấn có mối quan hệ với cơ quan nhà nước để tiếp cận các thông tin, tài liệu;"
+  },
+  {
+    "bbox": [
+      63.793,
+      283.139,
+      472.931,
+      319.611
+    ],
+    "category": "List-item",
+    "text": "* Việc truy cập website của chính quyền tỉnh, thành phố; thông tin trên website về các ưu đãi/khuyến khích/hỗ trợ đầu tư của tỉnh, về các quy định về thủ tục hành chính, về các văn bản điều hành, chi đạo của lãnh đạo tỉnh;"
+  },
+  {
+    "bbox": [
+      63.793,
+      327.769,
+      468.614,
+      340.726
+    ],
+    "category": "List-item",
+    "text": "* Việc dự đoán được những thay đổi ảnh hưởng đến hoạt động kinh doanh của doanh nghiệp;"
+  },
+  {
+    "bbox": [
+      63.793,
+      347.925,
+      212.004,
+      360.882
+    ],
+    "category": "List-item",
+    "text": "* Tính minh bạch trong đầu tư;"
+  },
+  {
+    "bbox": [
+      63.793,
+      368.56,
+      472.931,
+      393.995
+    ],
+    "category": "List-item",
+    "text": "* Việc tham gia vào quá trình hoạch định chính sách của địa phương (vai trò của các hiệp hội doanh nghiệp địa phương trong việc xây dựng và phản biện chính sách, quy định của tỉnh)."
+  },
+  {
+    "bbox": [
+      69.549,
+      412.231,
+      102.644,
+      423.268
+    ],
+    "category": "Section-header",
+    "text": "### HÌNH 12"
+  },
+  {
+    "bbox": [
+      63.793,
+      429.507,
+      471.972,
+      441.505
+    ],
+    "category": "Text",
+    "text": "Đánh giá của doanh nghiệp về mức độ minh bạch của môi trường kinh doanh theo giới của chủ doanh nghiệp"
+  },
+  {
+    "bbox": [
+      117.993,
+      484.695,
+      446.55,
+      605.149
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      388.513,
+      613.787,
+      472.931,
+      622.905
+    ],
+    "category": "Text",
+    "text": "Nguồn: VCO-USAID, Điều tra PCI"
+  },
+  {
+    "bbox": [
+      63.793,
+      655.058,
+      336.712,
+      664.176
+    ],
+    "category": "Text",
+    "text": "²³ Với các mức độ: Rất dễ; Tương đối dễ; Có thể tiếp cận; Có thể, nhưng khó và Không thể tiếp cận"
+  },
+  {
+    "bbox": [
+      63.793,
+      676.174,
+      90.173,
+      705.927
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      97.848,
+      687.691,
+      164.998,
+      695.85
+    ],
+    "category": "Text",
+    "text": "HIỆN QUA ĐIỂU TRA CÁC DOANH NGHIỆP ĐO PHỤ NỮ LÀM CHỦ DƯỜI TÁC ĐỘNG CỦA ĐẠI DỊCH COVID-19"
+  }
+]

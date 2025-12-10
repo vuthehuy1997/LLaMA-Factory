@@ -1,0 +1,92 @@
+[
+  {
+    "bbox": [
+      642,
+      92,
+      840,
+      119
+    ],
+    "category": "Page-header",
+    "text": "LỊCH SỬ ĐỀ ĐIỂU VIỆT NAM"
+  },
+  {
+    "bbox": [
+      126,
+      162,
+      842,
+      300
+    ],
+    "category": "Text",
+    "text": "nguồn sử liệu cho biết người Việt cổ đã xây dựng đề điều từ bao giờ. Hiện nay, chúng ta chỉ có thể căn cứ vào một số chi tiết được nhắc đến trong các bộ sách cổ của người Trung Hoa để có được hiểu biết sơ lược về vấn đề này."
+  },
+  {
+    "bbox": [
+      126,
+      330,
+      688,
+      362
+    ],
+    "category": "Section-header",
+    "text": "## II. XÂY DỰNG, PHÁT TRIỂN ĐỀ ĐIỂU TỪ THẾ KỲ X ĐẾN THẾ KỲ XVIII"
+  },
+  {
+    "bbox": [
+      126,
+      372,
+      456,
+      402
+    ],
+    "category": "Section-header",
+    "text": "### 1. Thời Ngô - Đinh - Tiền Lê (thế kỳ X)"
+  },
+  {
+    "bbox": [
+      126,
+      419,
+      842,
+      669
+    ],
+    "category": "Text",
+    "text": "Từ khi lũ lụt được ghi vào quốc sử thì công cuộc đắp đê, chống lũ lụt của dân tộc Việt Nam cũng được ghi vào quốc sử. Trong những triều đại đầu của nền tự chủ Ngô - Đinh - Tiền Lê, ngắn ngái, đầy biến động, họa ngoại xâm và các thể lực cát cứ nối lên. Nhà nước phong kiến chưa đủ sức để lo nhiều đến việc phòng chống lũ lụt và cũng chưa có tổ chức biên soạn quốc sử nên nhiều sự kiện thuộc các triều đại hoặc việc đắp đê đã không được ghi lại."
+  },
+  {
+    "bbox": [
+      126,
+      678,
+      842,
+      820
+    ],
+    "category": "Text",
+    "text": "Năm Mậu Tuất (938), Ngô Quyền đánh thắng quân Nam Hán trên sông Bạch Đằng đã chấm dứt thời kỳ Bắc thuộc, mở ra một thời kỳ mới trong lịch sử dân. Thời kỳ này chiến tranh loạn lạc, công tác đắp đê, trị thủy chưa có điều kiện phát triển."
+  },
+  {
+    "bbox": [
+      126,
+      829,
+      842,
+      1077
+    ],
+    "category": "Text",
+    "text": "Thời Tiền Lê, nhà nước chăm lo tới việc đào kênh mương, sông ngòi tạo thuận lợi cho giao thông, vừa để tưới tiêu nước cho đồng ruộng. Chẳng hạn như việc cho đào kênh từ núi Đồng Cố (Yên Định, Thanh Hóa) đến sòng Bà Hòa (Tỉnh Gia, Thanh Hóa) vào năm Quý Mùi (983), vét sòng Đa Cái (Hưng Nguyên, Nghệ An) năm Quý Mảo (1003), đào các kênh ở Châu Ái năm Ký D產 (1009)."
+  },
+  {
+    "bbox": [
+      126,
+      1086,
+      842,
+      1330
+    ],
+    "category": "Text",
+    "text": "Có thể thấy, đất nước vừa mới giành được độc lập, việc triều chính chưa ổn định, phải đối phó với các thể lực phong kiến trong nước nối lên cát cứ tranh维护 quyền lực; đồng thời phải chống quân Tông. Các vương triều Đinh – Tiền Lê chưa có điều kiện tập trung giải quyết vấn đề đê sòng. Nhưng chắc chắn là nhân dân các làng xã, các bộ vấn tiến hành công việc đắp đê, khoanh vùng để tự bảo vệ."
+  },
+  {
+    "bbox": [
+      814,
+      1343,
+      840,
+      1365
+    ],
+    "category": "Page-footer",
+    "text": "19"
+  }
+]
